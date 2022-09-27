@@ -2,4 +2,4 @@ Essa seção apresenta todos os requisitos funcionais da aplicação, especifica
 
 ***
 
-<Apresente todos os casos de uso da aplicação. Você deve elaborar e expor aqui um diagrama de casos de uso, que exiba visualmente todos os atores e casos de uso da aplicação, além de seus relacionamentos. Veja um exemplo de diagrama de caso de uso que poderia ser adicionado ao documento:>
+![Imagem 1](https://github.com/TBAO2022/TBAO-JOGO/blob/main/casos%20de%20uso/UC1.PNG?raw=true)
