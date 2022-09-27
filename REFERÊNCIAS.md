@@ -1,3 +1,7 @@
+[Gerenciamento de projetos](https://www.notion.so/pt-br)
+
+[Codificação](https://code.visualstudio.com/)
+
 [Diagrama de casos de uso](https://astah.net/)
 
 [Criação dos personagens](https://www.heroforge.com/)
