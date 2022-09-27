@@ -1,3 +1,5 @@
+[Cursos](https://www.udemy.com/?deal_code=&utm_term=Homepage&utm_content=Textlink&utm_campaign=Rakuten-default&ranMID=39197&ranEAID=%2F68Yt01SgtI&ranSiteID=_68Yt01SgtI-WW4ni4p9KNXQwQcOtqiL_Q&utm_source=aff-campaign&LSNPUBID=%2F68Yt01SgtI&utm_medium=udemyads)
+
 [Gerenciamento de projetos](https://www.notion.so/pt-br)
 
 [Codificação](https://code.visualstudio.com/)
