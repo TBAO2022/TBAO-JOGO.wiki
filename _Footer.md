@@ -1,0 +1,1 @@
+![viking](https://github.com/TBAO2022/TBAO-JOGO/blob/main/fundos/footer.PNG)
