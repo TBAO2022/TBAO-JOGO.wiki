@@ -2,4 +2,4 @@ Essa seção apresenta o diagrama de classes relacionado ao cenário da aplicaç
 
 ***
 
-<Um diagrama de classes é projetado principalmente para desenvolvedores fornecerem o modelo conceitual e a arquitetura do sistema que está sendo desenvolvido. Normalmente, um diagrama de classes consiste em mais de uma classe ou em todas as classes criadas para um sistema. Os principais constituintes deste diagrama de classes são as classes e as suas relações: generalização, agregação, associação, e vários outros tipos de dependências. Veja um exemplo de diagrama de classes que poderia ser adicionado ao documento:>
+![Diagrama de classe](https://github.com/TBAO2022/TBAO-JOGO/blob/main/diagrama%20classe/diagrama_classe.PNG?raw=true)
